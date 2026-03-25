@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================= */
+/* NAVBAR ANIMATION */
+/* ============================= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn .2s ease-out;
+}
+
+.animate-slideDown {
+  animation: slideDown .25s ease-out;
+}
+
+/* ============================= */
+/* MIDTRANS — FRONTEND ONLY */
+/* ============================= */
+body.frontend iframe[src*="midtrans"],
+body.frontend iframe[src*="snap"] {
+    pointer-events: none !important;
+}
+
+/* ============================= */
+/* DESKRIPSI CAMPAIGN */
+/* ============================= */
+body.frontend .campaign-description {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+body.frontend .campaign-description figure.image {
+    margin: 0 !important;
+}
+
+body.frontend .campaign-description img {
+    width: 260px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ============================= */
+/* CKEDITOR ADMIN */
+/* ============================= */
+.admin .ck-editor {
+    position: relative;
+    z-index: 1;
+}
+
+.admin .ck-editor__editable {
+    min-height: 200px !important;
+}
